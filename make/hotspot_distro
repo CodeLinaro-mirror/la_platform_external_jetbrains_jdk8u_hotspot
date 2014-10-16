@@ -28,5 +28,5 @@
 
 # Don't put quotes (fail windows build).
 HOTSPOT_VM_DISTRO=Java HotSpot(TM)
-COMPANY_NAME=Oracle Corporation
+COMPANY_NAME=JetBrains s.r.o
 PRODUCT_NAME=Java(TM) Platform SE
