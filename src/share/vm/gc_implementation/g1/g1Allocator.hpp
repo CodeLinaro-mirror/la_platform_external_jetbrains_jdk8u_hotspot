@@ -43,6 +43,7 @@ protected:
 public:
    G1Allocator(G1CollectedHeap* heap) :
      _g1h(heap), _summary_bytes_used(0) { }
+   virtual ~G1Allocator() {}
 
    static G1Allocator* create_allocator(G1CollectedHeap* g1h);
 
@@ -106,6 +107,7 @@ protected:
   HeapRegion* _retained_old_gc_alloc_region;
 public:
   G1DefaultAllocator(G1CollectedHeap* heap) : G1Allocator(heap), _retained_old_gc_alloc_region(NULL) { }
+  virtual ~G1DefaultAllocator() {}
 
   virtual void init_mutator_alloc_region();
   virtual void release_mutator_alloc_region();
